@@ -1,0 +1,1 @@
+ALL ALL=(root) NOPASSWD: NOSETENV: /home/pypto-tools/pto-filepin/app/pto-filepin pin *, /home/pypto-tools/pto-filepin/app/pto-filepin release *

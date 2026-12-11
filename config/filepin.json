@@ -1,0 +1,5 @@
+{
+  "cache_root": "/mnt/pto-cache",
+  "access": "shared",
+  "groups": {}
+}
